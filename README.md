@@ -1,36 +1,59 @@
-<h1>Juan Andrés Rojas</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07131f,50:0b3b44,100:3ee6c8&height=190&section=header&text=Juan%20Andr%C3%A9s%20Rojas&fontSize=46&fontColor=eef6f8&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20specialized%20in%20AI&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Juan Andrés Rojas · Full-Stack Developer specialized in AI" />
 
-<h3>Full-Stack Developer specialized in AI</h3>
+<div align="center">
 
-I build software end to end (web apps, APIs and cloud systems) and put AI to work inside it.
-
-<p>
-  <a href="https://juanrojas.vercel.app"><img src="https://img.shields.io/badge/Portfolio-juanrojas.vercel.app-0b1d2e?style=flat-square" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/juan-andres-rojas/"><img src="https://img.shields.io/badge/LinkedIn-juan--andres--rojas-0b1d2e?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
-  <a href="mailto:rojassalinasjuanandres@gmail.com"><img src="https://img.shields.io/badge/Email-rojassalinasjuanandres%40gmail.com-0b1d2e?style=flat-square&logo=gmail" alt="Email"></a>
-</p>
-
-## What I'm building now
-
-- A platform that monitors **11 public procurement portals** every day (Python on AWS Lambda, Playwright, DynamoDB) and alerts the team on Slack.
-- A **multi-agent LLM pipeline** that reads tender documents chapter by chapter and estimates costs: 280+ chapters read, 13 estimates delivered.
-- **CV pre-screening with the Claude API** and a Slack agent that scores new business opportunities.
-- Serverless systems in **TypeScript with AWS CDK** and web apps in **Next.js**.
-
-## Stack
+<a href="https://juanrojas.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=3EE6C8&center=true&vCenter=true&width=640&lines=I+build+software+end+to+end%2C+with+AI+inside;Web+apps+%C2%B7+APIs+%C2%B7+cloud+systems+%C2%B7+LLM+agents;TypeScript+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+AWS;Shipping+to+production%2C+not+just+demos+%F0%9F%9A%80" alt="Typing intro" />
+</a>
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <a href="https://juanrojas.vercel.app"><img src="https://img.shields.io/badge/Portfolio-juanrojas.vercel.app-0b1d2e?style=for-the-badge&logo=vercel&logoColor=3ee6c8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/juan-andres-rojas/"><img src="https://img.shields.io/badge/LinkedIn-juan--andres--rojas-0b1d2e?style=for-the-badge&logo=linkedin&logoColor=3ee6c8" alt="LinkedIn" /></a>
+  <a href="mailto:rojassalinasjuanandres@gmail.com"><img src="https://img.shields.io/badge/Email-Write_me-0b1d2e?style=for-the-badge&logo=gmail&logoColor=3ee6c8" alt="Email" /></a>
 </p>
 
-## Featured projects
+<img src="https://komarev.com/ghpvc/?username=JuanRojasDev&label=Profile%20views&color=0b3b44&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/JuanRojasDev?style=social" alt="Followers" />
+<img src="https://img.shields.io/badge/Languages-English%20C1%20%26%20Spanish-0b3b44" alt="Languages" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+<img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="290" alt="Coding" />
+
+### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
+
+- 🧠 **Full-stack developer specialized in AI**: I build the complete product (frontend, backend, data and cloud) and put language models to work inside it.
+- 🔭 Building production AI systems at **Invent.io**: a platform that monitors **11 procurement portals** every day, a **multi-agent pipeline** that reads tender documents (280+ chapters, 13 cost estimates) and **CV pre-screening with the Claude API**.
+- ⚙️ Serverless in **TypeScript with AWS CDK**, web apps in **Next.js**, automations with **Make** and **n8n**.
+- 🏆 1st place, Hackathon SummitTech 2024.
+- 📫 **rojassalinasjuanandres@gmail.com** · Bogotá, Colombia
+
+<br clear="right" />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,nodejs,python,react,nextjs,aws,docker,postgres,tailwind,git&perline=10" alt="TypeScript, Node.js, Python, React, Next.js, AWS, Docker, PostgreSQL, Tailwind, Git" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/OpenAI_GPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI GPT" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="Amazon Bedrock" />
+  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+### 🚀 Featured projects
 
 | Project | What it is |
 |---|---|
@@ -39,4 +62,37 @@ I build software end to end (web apps, APIs and cloud systems) and put AI to wor
 | [Rebusque](https://github.com/JuanRojasDev/rebusque) | Browser survival game set in a Colombian city. [Play it](https://rebusque.inventio.com.co). |
 | [Portfolio](https://github.com/JuanRojasDev/juan-rojas-portafolio-web) | My personal site: [juanrojas.vercel.app](https://juanrojas.vercel.app). |
 
-Bogotá, Colombia · English C1 · Español nativo
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+<img align="right" alt="Music" height="170px" src="https://media.giphy.com/media/J5B1Y8QZnzXXbLQIBu/giphy.gif" />
+
+### 🎧 Spotify Playing
+
+<a href="https://open.spotify.com/intl-es/track/0VjIjW4GlUZAMYd2vXMi3b?si=f8da4fb8bf2e456f"><img src="https://img.shields.io/badge/Spotify-Now_playing_while_I_code-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
+
+<!-- SPOTIFY_LIVE: cuando Juan conecte su Spotify, reemplazar esta línea por el widget en vivo -->
+
+<br clear="right" />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+### 📊 GitHub stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JuanRojasDev&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="40%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=JuanRojasDev&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="GitHub stats" width="55%" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=JuanRojasDev&theme=tokyonight&hide_border=true&ring=3EE6C8&fire=3EE6C8&currStreakLabel=3EE6C8" alt="GitHub streak" width="60%" />
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3ee6c8,50:0b3b44,100:07131f&height=110&section=footer" width="100%" alt="" />
