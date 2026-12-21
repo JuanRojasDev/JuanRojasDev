@@ -1,8 +1,8 @@
-name: Generate snake animation
+name: Generate snake animation and song card
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -13,6 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
       - name: Generate the snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -20,6 +23,13 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#3ee6c8&color_dots=#0b1d2e,#0b3b44,#127a74,#22b5a0,#3ee6c8
+
+      # If Spotify does not answer, keep the card that is already published.
+      - name: Generate the song card
+        run: |
+          { pip install --quiet --break-system-packages jinja2==3.1.6 &&
+            python3 .github/spotify/render.py dist/spotify-card.svg; } ||
+            curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/spotify-card.svg" -o dist/spotify-card.svg
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v4
