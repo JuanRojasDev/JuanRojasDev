@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://juanrojas.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=3EE6C8&center=true&vCenter=true&width=640&lines=I+build+software+end+to+end%2C+with+AI+inside;Web+apps+%C2%B7+APIs+%C2%B7+cloud+systems+%C2%B7+LLM+agents;TypeScript+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+AWS;Shipping+to+production%2C+not+just+demos+%F0%9F%9A%80" alt="Typing intro" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=127A74&center=true&vCenter=true&width=640&lines=I+build+software+end+to+end%2C+with+AI+inside;Web+apps+%C2%B7+APIs+%C2%B7+cloud+systems+%C2%B7+LLM+agents;TypeScript+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+AWS;Shipping+to+production%2C+not+just+demos+%F0%9F%9A%80" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=3EE6C8&center=true&vCenter=true&width=640&lines=I+build+software+end+to+end%2C+with+AI+inside;Web+apps+%C2%B7+APIs+%C2%B7+cloud+systems+%C2%B7+LLM+agents;TypeScript+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+AWS;Shipping+to+production%2C+not+just+demos+%F0%9F%9A%80" alt="Typing intro" /></picture>
 </a>
 
 <p>
@@ -38,7 +38,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,nodejs,python,react,nextjs,aws,docker,postgres,tailwind,git&perline=10" alt="TypeScript, Node.js, Python, React, Next.js, AWS, Docker, PostgreSQL, Tailwind, Git" />
+    <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nodejs,python,react,nextjs,aws,docker,postgres,tailwind,git&perline=10&theme=light" /><img src="https://skillicons.dev/icons?i=ts,nodejs,python,react,nextjs,aws,docker,postgres,tailwind,git&perline=10" alt="TypeScript, Node.js, Python, React, Next.js, AWS, Docker, PostgreSQL, Tailwind, Git" /></picture>
   </a>
 </p>
 
@@ -68,7 +68,7 @@
 
 ### 🎧 Coding soundtrack
 
-<a href="https://open.spotify.com/playlist/37i9dQZF1DX48TTZL62Yht"><img src="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card.svg" alt="A random song from my coding soundtrack on Spotify" width="460" /></a>
+<a href="https://open.spotify.com/playlist/37i9dQZF1DX48TTZL62Yht"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card-light.svg" /><img src="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card.svg" alt="A random song from my coding soundtrack on Spotify" width="460" /></picture></a>
 
 <br clear="right" />
 
@@ -77,12 +77,12 @@
 ### 📊 GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JuanRojasDev&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="40%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=JuanRojasDev&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="GitHub stats" width="55%" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=JuanRojasDev&show_icons=true&locale=en&layout=compact&bg_color=ffffff&border_color=d1d9e0&title_color=0b3b44&text_color=3d4a57&icon_color=127a74" /><img src="https://github-readme-stats.vercel.app/api/top-langs?username=JuanRojasDev&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="40%" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=JuanRojasDev&show_icons=true&locale=en&bg_color=ffffff&border_color=d1d9e0&title_color=0b3b44&text_color=3d4a57&icon_color=127a74" /><img src="https://github-readme-stats.vercel.app/api?username=JuanRojasDev&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="GitHub stats" width="55%" /></picture>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=JuanRojasDev&theme=tokyonight&hide_border=true&ring=3EE6C8&fire=3EE6C8&currStreakLabel=3EE6C8" alt="GitHub streak" width="60%" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=JuanRojasDev&background=ffffff&border=d1d9e0&stroke=d1d9e0&ring=127A74&fire=127A74&currStreakLabel=127A74&currStreakNum=0b3b44&sideNums=0b3b44&sideLabels=3d4a57&dates=6e7781" /><img src="https://streak-stats.demolab.com?user=JuanRojasDev&theme=tokyonight&hide_border=true&ring=3EE6C8&fire=3EE6C8&currStreakLabel=3EE6C8" alt="GitHub streak" width="60%" /></picture>
 </div>
 
 <br>
