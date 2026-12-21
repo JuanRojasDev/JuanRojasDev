@@ -1,6 +1,7 @@
-"""Renders a random song from songs.json as a Spotify card.
+"""Renders a random song from songs.json as a Spotify card, dark and light.
 
-Usage: python render.py OUTPUT.svg [song number]
+Usage: python render.py OUTPUT_FOLDER [song number]
+Writes spotify-card.svg (dark) and spotify-card-light.svg with the same song.
 The design (card.svg.j2) is the "spotify-embed" theme of
 https://github.com/kittinan/spotify-github-profile (MIT, see LICENSE).
 """
@@ -33,32 +34,33 @@ def load_cover(song_id):
     return base64.b64encode(fetch(cover_url)).decode("ascii")
 
 
-def render(song):
+def render(song, cover, mode, start_at):
     seconds = song["ms"] // 1000
     template = Template((HERE / "card.svg.j2").read_text(encoding="utf-8"))
     return template.render(
         song_name=escape(song["title"]),
         artist_name=escape(song["artist"]),
-        img=load_cover(song["id"]),
+        img=cover,
         cover_image=True,
         is_now_playing=False,
         title_text="Coding soundtrack",
-        mode="dark",
+        mode=mode,
         border_radius=12,
-        progress_data={
-            "progress_percentage": 0,
-            "current_time": "0:00",
-            "remaining_time": f"{seconds // 60}:{seconds % 60:02d}",
-        },
+        seconds=seconds,
+        start_at=start_at,
+        progress_data={"remaining_time": f"{seconds // 60}:{seconds % 60:02d}"},
     )
 
 
 def main():
     songs = json.loads((HERE / "songs.json").read_text(encoding="utf-8"))
     song = songs[int(sys.argv[2])] if len(sys.argv) > 2 else random.choice(songs)
-    output = Path(sys.argv[1])
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(render(song), encoding="utf-8")
+    cover = load_cover(song["id"])
+    start_at = random.randint(15, 75)  # second at which the card starts playing
+    folder = Path(sys.argv[1])
+    folder.mkdir(parents=True, exist_ok=True)
+    for name, mode in (("spotify-card.svg", "dark"), ("spotify-card-light.svg", "light")):
+        (folder / name).write_text(render(song, cover, mode, start_at), encoding="utf-8")
     print(ascii(f"{song['title']} - {song['artist']}"))
 
 

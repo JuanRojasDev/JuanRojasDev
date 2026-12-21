@@ -14,6 +14,7 @@
         background-color: #181818;
         {% else %}
         background-color: #ffffff;
+        border: 1px solid #d1d9e0;
         {% endif %}
         border-radius: {{border_radius}}px;
         padding: 16px;
@@ -112,7 +113,7 @@
         {% if is_now_playing %}
         color: #1db954;
         {% else %}
-        color: #b3b3b3;
+        color: {% if mode == 'dark' %}#b3b3b3{% else %}#6a6a6a{% endif %};
         {% endif %}
       }
 
@@ -171,6 +172,33 @@
         text-align: center;
       }
 
+      /* The song moves on: --t counts its seconds, from start_at to the end, then repeats. */
+      @property --t {
+        syntax: "&lt;integer&gt;";
+        inherits: false;
+        initial-value: 0;
+      }
+
+      @keyframes play-time { from { --t: 0; } to { --t: {{ seconds }}; } }
+      @keyframes play-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+      .current-time::before {
+        counter-reset: minutes round(down, var(--t) / 60, 1) seconds mod(var(--t), 60);
+        content: counter(minutes) ":" counter(seconds, decimal-leading-zero);
+        animation: play-time {{ seconds }}s steps({{ seconds }}) -{{ start_at }}s infinite;
+      }
+
+      .progress-bar-fill {
+        width: 100%;
+        background-color: #1db954;
+        transform-origin: left;
+        animation: play-bar {{ seconds }}s linear -{{ start_at }}s infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .current-time::before, .progress-bar-fill { animation-play-state: paused; }
+      }
+
       /* Spotify Logo SVG color */
       .spotify-icon {
         fill: {% if mode == 'dark' %}#ffffff{% else %}#000000{% endif %};
@@ -201,14 +229,14 @@
           <div class="progress-container">
             <div class="progress-bar-bg">
               {% if progress_data %}
-                <div class="progress-bar-fill" style="width: {{ progress_data.progress_percentage }}%"></div>
+                <div class="progress-bar-fill"></div>
               {% else %}
                 <div class="progress-bar-fill" style="width: 0%"></div>
               {% endif %}
             </div>
             <div class="progress-times">
               {% if progress_data %}
-                <span>{{ progress_data.current_time }}</span>
+                <span class="current-time"></span>
                 <span>{{ progress_data.remaining_time }}</span>
               {% else %}
                 <span>0:00</span>
