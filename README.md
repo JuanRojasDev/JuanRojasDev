@@ -38,7 +38,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nodejs,python,react,nextjs,aws,docker,postgres,tailwind,git&perline=10&theme=light" /><img src="https://skillicons.dev/icons?i=ts,nodejs,python,react,nextjs,aws,docker,postgres,tailwind,git&perline=10" alt="TypeScript, Node.js, Python, React, Next.js, AWS, Docker, PostgreSQL, Tailwind, Git" /></picture>
+    <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cpython%2Creact%2Cnextjs%2Caws%2Cdocker%2Cpostgres%2Ctailwind%2Cgit&perline=10&theme=light" /><img src="https://skillicons.dev/icons?i=ts,nodejs,python,react,nextjs,aws,docker,postgres,tailwind,git&perline=10" alt="TypeScript, Node.js, Python, React, Next.js, AWS, Docker, PostgreSQL, Tailwind, Git" /></picture>
   </a>
 </p>
 
