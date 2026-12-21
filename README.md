@@ -66,11 +66,9 @@
 
 <img align="right" alt="Music" height="170px" src="https://media.giphy.com/media/J5B1Y8QZnzXXbLQIBu/giphy.gif" />
 
-### 🎧 Spotify Playing
+### 🎧 Coding soundtrack
 
-<a href="https://open.spotify.com/intl-es/track/0VjIjW4GlUZAMYd2vXMi3b?si=f8da4fb8bf2e456f"><img src="https://img.shields.io/badge/Spotify-Now_playing_while_I_code-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
-
-<!-- SPOTIFY_LIVE: cuando Juan conecte su Spotify, reemplazar esta línea por el widget en vivo -->
+<a href="https://open.spotify.com/playlist/37i9dQZF1DX48TTZL62Yht"><img src="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card.svg" alt="A random song from my coding soundtrack on Spotify" width="460" /></a>
 
 <br clear="right" />
 
