@@ -68,7 +68,7 @@
 
 ### 🎧 Coding soundtrack
 
-<a href="https://open.spotify.com/playlist/37i9dQZF1DX48TTZL62Yht"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card-light.svg" /><img src="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card.svg" alt="A random song from my coding soundtrack on Spotify" width="460" /></picture></a>
+<a href="https://open.spotify.com/playlist/37i9dQZF1DX48TTZL62Yht"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card-light.svg?v=2" /><img src="https://raw.githubusercontent.com/JuanRojasDev/JuanRojasDev/output/spotify-card.svg?v=2" alt="A random song from my coding soundtrack on Spotify" width="460" /></picture></a>
 
 <br clear="right" />
 
