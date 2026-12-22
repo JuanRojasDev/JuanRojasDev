@@ -25,7 +25,7 @@
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
 
 - 🧠 **Full-stack developer specialized in AI**: I build the complete product (frontend, backend, data and cloud) and put language models to work inside it.
-- 🔭 Building production AI systems at **Invent.io**: a platform that monitors **11 procurement portals** every day, a **multi-agent pipeline** that reads tender documents (280+ chapters, 13 cost estimates) and **CV pre-screening with the Claude API**.
+- 🔭 Building production AI systems at **Invent.io**: a platform that monitors **10 procurement portals** every day (59,713 opportunities recorded as of December 21, 2026), a **multi-agent pipeline** that reads tender documents and drafts the cost (69 chapters in 3 min 49 s, November 26, 2026) and **CV pre-screening with the Claude API**.
 - ⚙️ Serverless in **TypeScript with AWS CDK**, web apps in **Next.js**, automations with **Make** and **n8n**.
 - 🏆 1st place, Hackathon SummitTech 2024.
 - 📫 **rojassalinasjuanandres@gmail.com** · Bogotá, Colombia
